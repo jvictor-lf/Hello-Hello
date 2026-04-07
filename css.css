@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    text-align: center;
+}
+
+/* body{
+    background-color: rgb(146, 146, 146);
+} */
+
+html, body{
+    margin: 0;
+    height: 100%;
+}
+
+.ContainerMEIO{
+    display: flex;
+    flex: 0 0 80%;
+}
+
+.containerV{
+    flex-direction: column;
+    display: flex;
+    padding: 15px;
+    height: 100vh
+}
+
+
+header {
+    background-color: #ccc;
+    flex: 0 0 10%;
+}
+
+section{
+    background-color: aqua;
+    flex: 7;
+    order: 2;
+}
+
+article{
+    background-color: rgb(193, 126, 255);
+}
+
+aside{
+    background-color: rgb(255, 223, 176);
+    flex:3;
+    order: 2;
+}
+
+footer{
+    background-color: aquamarine;
+}
+
+header, footer{
+    flex: 1;
+}
